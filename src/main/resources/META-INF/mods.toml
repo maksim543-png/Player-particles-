@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[54,)"
+license="MIT"
+
+[[mods]]
+modId="playerparticles"
+version="1.0.0"
+displayName="Player Particles"
+description='''Particles around the player: automatic or manual mode.'''
+
+[[dependencies.playerparticles]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.4,)"
+ordering="NONE"
+side="CLIENT"
