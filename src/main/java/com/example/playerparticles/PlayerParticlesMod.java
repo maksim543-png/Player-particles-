@@ -15,6 +15,7 @@ public class PlayerParticlesMod {
         context.registerConfig(ModConfig.Type.CLIENT, PPConfig.SPEC);
         if (FMLEnvironment.dist == Dist.CLIENT) {
             MinecraftForge.EVENT_BUS.register(new ClientHandler());
+            context.getModEventBus().addListener(ClientHandler::registerKeys);
         }
     }
 }
